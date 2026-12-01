@@ -109,4 +109,10 @@ export const GAMES = [
     tags: ['塔防', '合成', '策略'], screen: '竖屏', mins: 6, more: '拖拽操作，单手可玩',
     record: () => { const n = +(localStorage.getItem('echo_mozi_best') || 0); return n ? '最高战功 <b>' + n.toLocaleString() + '</b>' : ''; },
   },
+  {
+    id: 'paper', no: 18, date: '2026-12-01', name: '纸上星海', url: 'paper/', cover: 'covers/paper.jpg', pos: '50% 50%',
+    intro: '桌上摊开一本立体书，三族在荒原星球上抢晶片：铆钉纸箱的铁盒联邦、水彩晕开的墨菌巢群、白纸金边的晶纸圣殿。点虚线圈，建筑从纸板里折起来；出兵、拖集结旗推平对面主基地。迷雾是铅笔稿，视野到哪水彩就晕到哪；各族还有纸飞机轰炸、菌潮、折纸风暴三种大招。',
+    tags: ['即时战略', '策略', '三族'], screen: '横屏', mins: 8, more: '鼠标或触屏，横屏更舒服',
+    record: () => { const n = +(localStorage.getItem('echo_paper_best') || 0); return n ? '最高战绩 <b>' + n.toLocaleString() + '</b>' : ''; },
+  },
 ];
